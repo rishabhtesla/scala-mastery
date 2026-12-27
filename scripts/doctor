@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if [[ "$(uname -s)" == "Darwin" ]] && command -v /usr/libexec/java_home >/dev/null 2>&1; then
+  export JAVA_HOME="$(/usr/libexec/java_home -v 17)"
+  export PATH="$JAVA_HOME/bin:$PATH"
+fi
+for command_name in java sbt; do
+  command -v "$command_name" >/dev/null 2>&1 || { printf '[missing] %s\n' "$command_name" >&2; exit 1; }
+  printf '[ok] %s -> %s\n' "$command_name" "$(command -v "$command_name")"
+done
+java -version
+sbt --version

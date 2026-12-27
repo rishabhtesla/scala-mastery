@@ -1,0 +1,7 @@
+# Chapter 06: Type Classes, Givens and Extensions
+
+A type class describes capability separately from inheritance. `Render[A]` says a value of type `A` can be rendered. A `given Render[PaymentState]` supplies the behavior; a `using Render[A]` parameter requests it. Extension methods provide fluent syntax without modifying the original type.
+
+## Break/fix
+
+Put rendering inside every domain class. Compare that coupling with adding a new output format through a separate type-class instance.
