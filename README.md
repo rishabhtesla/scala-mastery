@@ -4,11 +4,29 @@ A self-contained Scala 3 textbook for interview revision. The project moves from
 
 ## Start here
 
+If you are new to Scala, read [BEGINNER_GUIDE.md](BEGINNER_GUIDE.md) before Chapter 01. Use [CONCEPT_INDEX.md](CONCEPT_INDEX.md) when revising for an interview.
+
 ```bash
 ./scripts/doctor
 ./scripts/test
-./scripts/run
+./scripts/run-examples
 ```
+
+Run one chapter beside its textbook page:
+
+```bash
+./scripts/run-chapter 01-syntax-and-types
+```
+
+## Where the code is
+
+```text
+chapters/<chapter>/code/Example.scala  small beginner-oriented runnable example
+src/main/scala/                       reusable canonical implementation
+src/test/scala/                       executable behavior and edge cases
+```
+
+Every chapter README links to all three layers.
 
 ## Current learning order
 

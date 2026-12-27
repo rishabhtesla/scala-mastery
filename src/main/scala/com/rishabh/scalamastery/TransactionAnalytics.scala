@@ -8,6 +8,7 @@ final case class Transaction(category: String, amount: BigDecimal, completed: Bo
 
 /** Immutable collection transformations for reporting. */
 object TransactionAnalytics:
+  /** Groups only completed transactions and totals each category without mutating input. */
   def completedTotalsByCategory(transactions: List[Transaction]): Map[String, BigDecimal] =
     transactions
       .filter(_.completed)
@@ -16,5 +17,6 @@ object TransactionAnalytics:
       .mapValues(_.foldLeft(BigDecimal(0))((total, transaction) => total + transaction.amount))
       .toMap
 
+  /** Returns a new descending-value report while preserving the caller's original list. */
   def sortedCompleted(transactions: List[Transaction]): List[Transaction] =
     transactions.filter(_.completed).sortBy(transaction => -transaction.amount)
