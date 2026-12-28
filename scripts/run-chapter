@@ -15,6 +15,11 @@ case "${1:-}" in
   05-option-either-try) MAIN=com.rishabh.scalamastery.chapters.OptionEitherTryExample ;;
   06-type-classes) MAIN=com.rishabh.scalamastery.chapters.TypeClassesExample ;;
   07-futures-and-concurrency) MAIN=com.rishabh.scalamastery.chapters.FuturesAndConcurrencyExample ;;
+  08-oop-and-language-mechanics) MAIN=com.rishabh.scalamastery.chapters.OopAndLanguageMechanicsExample ;;
+  09-control-flow-and-evaluation) MAIN=com.rishabh.scalamastery.chapters.ControlFlowAndEvaluationExample ;;
+  10-functional-collections-and-laziness) MAIN=com.rishabh.scalamastery.chapters.FunctionalCollectionsExample ;;
+  11-advanced-types-and-abstractions) MAIN=com.rishabh.scalamastery.chapters.AdvancedTypesExample ;;
+  12-jvm-concurrency) MAIN=com.rishabh.scalamastery.chapters.JvmConcurrencyExample ;;
   *)
     printf 'Usage: %s <chapter-directory>\n\nAvailable chapters:\n' "$0" >&2
     find "$ROOT/chapters" -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort >&2

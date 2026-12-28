@@ -7,11 +7,12 @@ Use this order:
 ```text
 values and types
     -> case classes and sealed traits
-    -> collections
-    -> functions
+    -> OOP, traits and generics
+    -> collections and functions
     -> Option/Either/Try
-    -> type classes
-    -> Futures
+    -> lazy/functional collections
+    -> type classes and advanced types
+    -> Futures and JVM concurrency
 ```
 
 Each chapter introduces one main idea. Run its example before opening the reusable implementation.
